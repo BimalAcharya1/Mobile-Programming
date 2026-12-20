@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:label="Lab-6: ListView, GridView &amp; RecyclerView"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MaterialComponents.Light.DarkActionBar"
+        android:usesCleartextTraffic="true">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".Q1SubjectsActivity"
+            android:label="Q1: 10 BCA Subjects (ListView)"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".Q2StudentsActivity"
+            android:label="Q2: Students (Custom Dialog)"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".Q3FruitsActivity"
+            android:label="Q3: 10 Fruits (GridView)"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".Q4AppsActivity"
+            android:label="Q4: Social Apps (GridView)"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".WebViewActivity"
+            android:label="Website View"
+            android:parentActivityName=".Q4AppsActivity" />
+
+        <activity
+            android:name=".Q5EmployeesActivity"
+            android:label="Q5: 5 Employees (RecyclerView)"
+            android:parentActivityName=".MainActivity" />
+
+    </application>
+</manifest>
