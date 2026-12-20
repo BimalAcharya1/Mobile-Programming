@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Lab 1</string>
+    <string name="menu_title">Lab 1 - Layouts and Widgets</string>
+    <string name="btn_q1_relative">Q1: Login Form (Relative Layout)</string>
+    <string name="btn_q1_absolute">Q1: Login Form (Absolute Layout)</string>
+    <string name="btn_q1_constraint">Q1: Login Form (Constraint Layout)</string>
+    <string name="btn_q2">Q2: Student Table (Table Layout)</string>
+    <string name="btn_q3">Q3: Calculator (Addition)</string>
+</resources>
